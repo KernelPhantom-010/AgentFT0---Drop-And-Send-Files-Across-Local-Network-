@@ -54,7 +54,7 @@ Files received by the server or downloaded by a client are stored in the **folde
 
 ### Prerequisites
 
-- Windows / Linux / macOS *(Qt-supported platforms)*
+- Windows
 - Qt 5.x or Qt 6.x runtime libraries
 - Both machines must be on the **same local network (LAN)**
 
